@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlipLedger — Offline Receipt Scanner &amp; Tax Ledger</title>
+  <style>
+    :root { --bg: #FAF9F5; --card: #FFFFFF; --ink: #161C19; --muted: #56635C; --accent: #1C6B45; --line: #E4E2DA; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111614; --card: #19201D; --ink: #EDF2EF; --muted: #9BA8A1; --accent: #4FA978; --line: #28332E; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    .brand { font-size: 18px; font-weight: 600; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+    .mark { width: 28px; height: 28px; border-radius: 7px; background: var(--accent); color: #FAF9F5; display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; }
+    nav { display: flex; gap: 18px; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+    h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; margin: 40px 0 12px; }
+    .lead { font-size: 17px; color: var(--muted); margin: 0 0 32px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 28px 0 36px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+    .card h2 { font-size: 16px; margin: 0 0 6px; color: var(--ink); }
+    .card p { font-size: 14px; color: var(--muted); margin: 0; }
+    .pricing { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; }
+    .pricing h2 { font-size: 18px; margin: 0 0 8px; }
+    .pricing p { margin: 4px 0; font-size: 14px; color: var(--muted); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="mark">S</span>SlipLedger</a>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Offline receipt scanning built for tax season</h1>
+      <p class="lead">Capture paper receipts, split mixed purchases, and export clean CSV, PDF, and CPA ZIP bundles directly on your iPhone and iPad. No account, no ads, and no cloud lock-in.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>1-Second On-Device OCR</h2>
+          <p>Apple Vision reads merchant, date, sales tax, subtotal, and total locally without uploading photos to external servers.</p>
+        </div>
+        <div class="card">
+          <h2>Batch &amp; Long Receipts</h2>
+          <p>Import up to 15 photos, split multi-page PDFs automatically, or stitch up to 3 vertical photos for extra-long store slips.</p>
+        </div>
+        <div class="card">
+          <h2>Schedule C &amp; Quarters</h2>
+          <p>Filter Q1–Q4 estimated tax periods, track reimbursable items, and split mixed retail receipts across official tax lines.</p>
+        </div>
+        <div class="card">
+          <h2>Audit-Ready Exports</h2>
+          <p>Generate UTF-8 CSV spreadsheets, multi-page PDF reports, or complete ZIP bundles named YYYY-MM-DD_Merchant_Total.jpg.</p>
+        </div>
+      </div>
+
+      <section class="pricing">
+        <h2>Simple, honest pricing</h2>
+        <p><strong>Free forever for saved data:</strong> Browse and export saved receipts to CSV anytime with no subscription.</p>
+        <p><strong>Annual Pro:</strong> $19.99/year with a 7-day free trial and an optional Day-6 local renewal reminder.</p>
+        <p><strong>Lifetime Pro:</strong> $39.99 one-time purchase with no recurring billing.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>SlipLedger · On-Device Receipt Ledger</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms</a></span>
+    </footer>
+  </div>
+</body>
+</html>
